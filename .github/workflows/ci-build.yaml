@@ -33,4 +33,6 @@ jobs:
         run: flake8 app tests
 
       - name: Run unit tests with Nose
+        env:
+          PYTHONPATH: .
         run: nosetests
